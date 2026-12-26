@@ -1,0 +1,58 @@
+{
+  "language": "id",
+  "theme": "corporate",
+  "date": "2026-12-28",
+  "place": "Medan",
+  "use_identity": false,
+  "provider": {
+    "company": "PT Aruna Contoh Digital",
+    "tagline": "Perusahaan fiktif untuk contoh dokumen",
+    "address": "Jalan Contoh No. 1, Medan",
+    "email": "halo@example.com",
+    "phone": "061-0000000",
+    "website": "example.com",
+    "logo": "logo.png"
+  },
+  "client": {"name": "PT ABC", "position": "Direktur Utama"},
+  "project": {"title": "Pengembangan Aplikasi Operasional Terpadu", "subtitle": "Satu sumber data untuk permintaan, persetujuan, dan laporan"},
+  "budget": {
+    "currency": "IDR",
+    "price_status": "client_provided",
+    "tax_status": "unknown",
+    "target_total": 150000000,
+    "items": [
+      {"category": "labor", "name": "Analis sistem", "qty": 1.5, "unit": "orang-bulan", "weight": 15},
+      {"category": "labor", "name": "Perancang antarmuka", "qty": 1, "unit": "orang-bulan", "weight": 9},
+      {"category": "labor", "name": "Pengembang aplikasi (2 orang)", "qty": 6, "unit": "orang-bulan", "weight": 66},
+      {"category": "labor", "name": "Penguji mutu", "qty": 1.5, "unit": "orang-bulan", "weight": 12},
+      {"category": "labor", "name": "Manajemen proyek", "qty": 1, "unit": "paket", "weight": 24},
+      {"category": "operational", "name": "Server uji dan server produksi", "qty": 4, "unit": "bulan", "weight": 8},
+      {"category": "operational", "name": "Pelatihan pengguna dan administrator", "qty": 2, "unit": "sesi", "weight": 6},
+      {"category": "material", "name": "Dokumentasi teknis dan panduan pengguna", "qty": 1, "unit": "paket", "weight": 5},
+      {"category": "transport", "name": "Kunjungan kerja ke lokasi klien", "qty": 5, "unit": "kunjungan", "weight": 5}
+    ],
+    "payment_terms": [
+      {"name": "Termin 1", "percent": 30, "due": "Kontrak ditandatangani"},
+      {"name": "Termin 2", "percent": 30, "due": "Rancangan dan modul inti disetujui"},
+      {"name": "Termin 3", "percent": 30, "due": "Uji terima pengguna selesai"},
+      {"name": "Termin 4", "percent": 10, "due": "Serah terima akhir"}
+    ]
+  },
+  "timeline": {
+    "unit": "Bulan", "count": 4,
+    "items": [
+      {"name": "Analisis kebutuhan dan proses", "start": 1, "end": 1},
+      {"name": "Rancangan antarmuka dan arsitektur", "start": 1, "end": 2},
+      {"name": "Pengembangan modul inti", "start": 2, "end": 3},
+      {"name": "Integrasi dan migrasi data awal", "start": 3, "end": 3},
+      {"name": "Pengujian dan uji terima pengguna", "start": 3, "end": 4},
+      {"name": "Pelatihan, peluncuran, serah terima", "start": 4, "end": 4}
+    ]
+  },
+  "documents": [
+    {"type": "letter", "kind": "cover", "content_file": "surat-pengantar.md", "subject": "Penyampaian Proposal Pengembangan Aplikasi", "attachment": "1 (satu) berkas"},
+    {"type": "letter", "kind": "offer", "content_file": "surat-penawaran.md", "subject": "Penawaran Pengembangan Aplikasi Operasional Terpadu", "attachment": "Rencana Anggaran Biaya"},
+    {"type": "proposal", "kind": "application", "content_file": "proposal.md"},
+    {"type": "budget", "content_file": "rab.md"}
+  ]
+}

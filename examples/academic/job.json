@@ -1,0 +1,24 @@
+{
+  "language": "id",
+  "theme": "academic",
+  "date": "2026-12-28",
+  "use_identity": false,
+  "provider": {"company": "Universitas Contoh"},
+  "client": {"name": "Lembaga Penelitian Contoh"},
+  "project": {"title": "Deteksi Tumpang Tindih Norma pada Rancangan Peraturan Daerah dengan Model Bahasa Besar"},
+  "budget": {
+    "price_status": "estimate", "tax_status": "unknown",
+    "items": [
+      {"category": "labor", "name": "Asisten peneliti (2 orang)", "qty": 16, "unit": "orang-bulan", "unit_price": 1500000},
+      {"category": "labor", "name": "Anotator ahli hukum", "qty": 300, "unit": "pasangan pasal", "unit_price": 40000},
+      {"category": "operational", "name": "Sewa komputasi GPU", "qty": 200, "unit": "jam", "unit_price": 45000},
+      {"category": "material", "name": "Media penyimpanan dan cetak", "qty": 1, "unit": "paket", "unit_price": 3000000},
+      {"category": "transport", "name": "Diskusi terpumpun dengan pemangku kepentingan", "qty": 2, "unit": "kegiatan", "unit_price": 4500000}
+    ]
+  },
+  "timeline": {"unit": "Bulan", "count": 10, "items": [
+    {"name": "Penyusunan korpus", "start": 1, "end": 3}, {"name": "Anotasi ahli", "start": 3, "end": 5},
+    {"name": "Pengembangan model", "start": 4, "end": 7}, {"name": "Evaluasi dan audit bias", "start": 7, "end": 9},
+    {"name": "Penulisan luaran", "start": 8, "end": 10}]},
+  "documents": [{"type": "proposal", "kind": "research", "content_file": "proposal.md"}]
+}

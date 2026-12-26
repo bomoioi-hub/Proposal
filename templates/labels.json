@@ -1,0 +1,53 @@
+{
+  "id": {
+    "months": ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"],
+    "toc": "Daftar Isi", "page": "Halaman", "prepared_for": "Disusun untuk", "prepared_by": "Disusun oleh", "attention": "u.p.",
+    "proposal": "Proposal", "offering": "Dokumen Penawaran", "letter": "Surat", "budget": "Rencana Anggaran Biaya",
+    "executive-summary": "Ringkasan Eksekutif", "technical-spec": "Spesifikasi Teknis", "implementation-plan": "Rencana Implementasi", "supporting": "Dokumen Pendukung",
+    "number": "Nomor", "attachment": "Lampiran", "subject": "Perihal", "to": "Yth.", "at_place": "di Tempat", "salutation": "Dengan hormat,", "closing": "Hormat kami,", "cc": "Tembusan:",
+    "no": "No.", "item": "Uraian", "qty": "Volume", "unit": "Satuan", "unit_price": "Harga Satuan", "amount": "Jumlah", "subtotal": "Subtotal", "discount": "Diskon", "net": "Dasar setelah diskon dan biaya", "adjustment": "Pembulatan", "total": "Total", "in_words": "Terbilang",
+    "labor": "Tenaga Kerja", "operational": "Operasional", "material": "Material", "transport": "Transportasi", "other": "Lain-lain",
+    "stage": "Tahap", "percent": "Persentase", "due": "Jatuh Tempo", "activity": "Kegiatan", "feature": "Cakupan", "price": "Harga", "yes": "✓", "no_mark": "–",
+    "company": "Perusahaan", "recipient": "Penerima", "position": "Jabatan", "address": "Alamat", "email": "Surel", "phone": "Telepon", "website": "Situs web",
+    "ph_number": "nomor surat", "ph_recipient": "nama penerima", "ph_client": "nama klien", "ph_company": "nama perusahaan penyedia", "ph_signer": "nama penandatangan", "ph_signer_position": "jabatan penandatangan", "ph_tax": "perlakuan pajak, termasuk atau belum termasuk PPN", "ph_position": "jabatan penerima", "ph_price": "harga",
+    "status_estimate": "Harga satuan merupakan estimasi awal dan belum diverifikasi dengan pemasok.",
+    "status_client_provided": "Harga mengacu pada nilai yang ditetapkan pemberi informasi; rinciannya adalah alokasi, bukan penawaran pemasok.",
+    "status_verified": "Harga satuan mengacu pada sumber yang dicantumkan.",
+    "tax_included": "Total sudah termasuk pajak.", "tax_excluded": "Total belum termasuk pajak.", "tax_exempt": "Transaksi ini dinyatakan tidak dikenai pajak oleh penyedia.",
+    "source": "Sumber harga", "part": "Bagian"
+  },
+  "en": {
+    "months": ["January","February","March","April","May","June","July","August","September","October","November","December"],
+    "toc": "Table of Contents", "page": "Page", "prepared_for": "Prepared for", "prepared_by": "Prepared by", "attention": "Attn.",
+    "proposal": "Proposal", "offering": "Commercial Offer", "letter": "Letter", "budget": "Project Budget",
+    "executive-summary": "Executive Summary", "technical-spec": "Technical Specification", "implementation-plan": "Implementation Plan", "supporting": "Supporting Document",
+    "number": "Ref.", "attachment": "Enclosure", "subject": "Subject", "to": "To:", "at_place": "", "salutation": "Dear Sir or Madam,", "closing": "Yours faithfully,", "cc": "cc:",
+    "no": "No.", "item": "Description", "qty": "Qty", "unit": "Unit", "unit_price": "Unit Price", "amount": "Amount", "subtotal": "Subtotal", "discount": "Discount", "net": "Base after discount and fees", "adjustment": "Rounding", "total": "Total", "in_words": "In words",
+    "labor": "Labour", "operational": "Operations", "material": "Materials", "transport": "Transport", "other": "Other",
+    "stage": "Stage", "percent": "Share", "due": "Due", "activity": "Activity", "feature": "Scope", "price": "Price", "yes": "✓", "no_mark": "–",
+    "company": "Company", "recipient": "Recipient", "position": "Position", "address": "Address", "email": "Email", "phone": "Phone", "website": "Website",
+    "ph_number": "reference number", "ph_recipient": "recipient name", "ph_client": "client name", "ph_company": "provider company name", "ph_signer": "signatory name", "ph_signer_position": "signatory position", "ph_tax": "tax treatment, included or excluded", "ph_position": "recipient position", "ph_price": "price",
+    "status_estimate": "Unit prices are preliminary estimates and have not been verified with suppliers.",
+    "status_client_provided": "The total follows the value given for this project; the breakdown is an allocation, not a supplier quotation.",
+    "status_verified": "Unit prices follow the sources listed.",
+    "tax_included": "The total includes tax.", "tax_excluded": "The total excludes tax.", "tax_exempt": "The provider states that this transaction is not subject to tax.",
+    "source": "Price source", "part": "Part"
+  },
+  "ms": {
+    "months": ["Januari","Februari","Mac","April","Mei","Jun","Julai","Ogos","September","Oktober","November","Disember"],
+    "toc": "Kandungan", "page": "Halaman", "prepared_for": "Disediakan untuk", "prepared_by": "Disediakan oleh", "attention": "u.p.",
+    "proposal": "Kertas Cadangan", "offering": "Dokumen Tawaran", "letter": "Surat", "budget": "Anggaran Kos",
+    "executive-summary": "Ringkasan Eksekutif", "technical-spec": "Spesifikasi Teknikal", "implementation-plan": "Pelan Pelaksanaan", "supporting": "Dokumen Sokongan",
+    "number": "Ruj. Kami", "attachment": "Lampiran", "subject": "Perkara", "to": "Kepada:", "at_place": "", "salutation": "Tuan/Puan,", "closing": "Yang benar,", "cc": "s.k.:",
+    "no": "Bil.", "item": "Perkara", "qty": "Kuantiti", "unit": "Unit", "unit_price": "Harga Seunit", "amount": "Jumlah", "subtotal": "Jumlah Kecil", "discount": "Diskaun", "net": "Asas selepas diskaun dan caj", "adjustment": "Pelarasan", "total": "Jumlah Keseluruhan", "in_words": "Dalam perkataan",
+    "labor": "Tenaga Kerja", "operational": "Operasi", "material": "Bahan", "transport": "Pengangkutan", "other": "Lain-lain",
+    "stage": "Peringkat", "percent": "Peratusan", "due": "Tarikh Akhir", "activity": "Aktiviti", "feature": "Skop", "price": "Harga",
+    "company": "Syarikat", "recipient": "Penerima", "position": "Jawatan", "address": "Alamat", "email": "E-mel", "phone": "Telefon", "website": "Laman web",
+    "ph_number": "nombor rujukan", "ph_recipient": "nama penerima", "ph_client": "nama pelanggan", "ph_company": "nama syarikat penyedia", "ph_signer": "nama penandatangan", "ph_signer_position": "jawatan penandatangan", "ph_tax": "layanan cukai, termasuk atau tidak termasuk", "ph_position": "jawatan penerima", "ph_price": "harga",
+    "status_estimate": "Harga seunit ialah anggaran awal dan belum disahkan dengan pembekal.",
+    "status_client_provided": "Jumlah mengikut nilai yang diberikan bagi projek ini; pecahannya ialah peruntukan, bukan sebut harga pembekal.",
+    "status_verified": "Harga seunit mengikut sumber yang disenaraikan.",
+    "tax_included": "Jumlah termasuk cukai.", "tax_excluded": "Jumlah tidak termasuk cukai.", "tax_exempt": "Penyedia menyatakan urus niaga ini tidak dikenakan cukai.",
+    "source": "Sumber harga", "part": "Bahagian"
+  }
+}

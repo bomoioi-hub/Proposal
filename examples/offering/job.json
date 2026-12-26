@@ -1,0 +1,32 @@
+{
+  "language": "id",
+  "theme": "executive",
+  "date": "2026-12-28",
+  "place": "Jakarta",
+  "use_identity": false,
+  "provider": {"company": "CV Lentera Contoh", "tagline": "Penyedia fiktif untuk contoh dokumen", "address": "Jalan Contoh No. 2, Jakarta", "email": "layanan@example.com", "color": "#0F5B57"},
+  "client": {"name": "PT Samudra Contoh", "position": "Manajer Operasional"},
+  "project": {"title": "Layanan Pemeliharaan Sistem Informasi", "subtitle": "Kontrak tahunan dengan tingkat layanan yang terukur"},
+  "budget": {
+    "price_status": "estimate",
+    "items": [
+      {"category": "labor", "name": "Teknisi pemeliharaan", "qty": 12, "unit": "bulan", "unit_price": 7500000},
+      {"category": "operational", "name": "Pemantauan dan pencadangan", "qty": 12, "unit": "bulan", "unit_price": 1500000},
+      {"category": "transport", "name": "Kunjungan rutin", "qty": 12, "unit": "kunjungan", "unit_price": 500000}
+    ],
+    "discount": {"percent": 5},
+    "taxes": [{"name": "PPN", "percent": 12, "base": "11/12"}],
+    "payment_terms": [
+      {"name": "Triwulan I", "percent": 25, "due": "Awal triwulan"}, {"name": "Triwulan II", "percent": 25, "due": "Awal triwulan"},
+      {"name": "Triwulan III", "percent": 25, "due": "Awal triwulan"}, {"name": "Triwulan IV", "percent": 25, "due": "Awal triwulan"}]
+  },
+  "packages": [
+    {"name": "Dasar", "price": 78000000, "features": {"Pemantauan sistem": true, "Waktu tanggap": "8 jam kerja", "Kunjungan rutin": false, "Laporan bulanan": true}},
+    {"name": "Utama", "price": "budget", "recommended": true, "features": {"Pemantauan sistem": true, "Waktu tanggap": "4 jam kerja", "Kunjungan rutin": "Bulanan", "Laporan bulanan": true}},
+    {"name": "Penuh", "price": 186000000, "features": {"Pemantauan sistem": true, "Waktu tanggap": "1 jam, setiap hari", "Kunjungan rutin": "Dua mingguan", "Laporan bulanan": true}}
+  ],
+  "documents": [
+    {"type": "offering", "kind": "annual", "content_file": "penawaran.md"},
+    {"type": "letter", "kind": "follow-up", "content_file": "tindak-lanjut.md", "subject": "Tindak Lanjut Penawaran Layanan Pemeliharaan"}
+  ]
+}

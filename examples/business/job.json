@@ -1,0 +1,32 @@
+{
+  "mode": "combined",
+  "language": "en",
+  "theme": "executive",
+  "date": "2026-12-28",
+  "use_identity": false,
+  "provider": {"company": "Sample Harvest Labs", "tagline": "A fictional start-up used for this example", "email": "hello@example.com", "website": "example.com"},
+  "client": {"name": "Example Ventures", "position": "Investment Committee"},
+  "project": {"title": "Fresh Produce, Sold Before It Is Picked", "subtitle": "Seed investment proposal"},
+  "budget": {
+    "currency": "USD", "price_status": "estimate", "tax_status": "exempt",
+    "items": [
+      {"category": "Product", "name": "Ordering platform, two engineers", "qty": 12, "unit": "month", "unit_price": 9000},
+      {"category": "Market", "name": "Pilot operations in two cities", "qty": 2, "unit": "city", "unit_price": 38000},
+      {"category": "Market", "name": "Farmer onboarding", "qty": 120, "unit": "farm", "unit_price": 150},
+      {"category": "Operations", "name": "Legal, finance and administration", "qty": 12, "unit": "month", "unit_price": 2500}
+    ],
+    "fees": [{"name": "Contingency", "percent": 8}],
+    "payment_terms": [
+      {"name": "Tranche 1", "percent": 60, "due": "Closing"},
+      {"name": "Tranche 2", "percent": 40, "due": "Pilot targets met in the first city"}
+    ]
+  },
+  "timeline": {"unit": "Q", "count": 4, "items": [
+    {"name": "Platform release", "start": 1, "end": 2}, {"name": "Pilot, first city", "start": 2, "end": 3},
+    {"name": "Pilot, second city", "start": 3, "end": 4}, {"name": "Decision on next round", "start": 4, "end": 4}]},
+  "documents": [
+    {"type": "letter", "kind": "cover", "content_file": "letter.md", "subject": "Seed investment proposal", "salutation": "Dear Members of the Investment Committee,"},
+    {"type": "proposal", "kind": "investment", "content_file": "proposal.md"},
+    {"type": "document", "kind": "executive-summary", "content_file": "summary.md"}
+  ]
+}

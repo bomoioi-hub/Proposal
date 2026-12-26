@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated documents and previews (the examples keep theirs)
+/output/
+/pages/
+*.tmp
+~$*
+.~lock.*
+
+# Personal data must never be committed
+.proposal-master-ai/
+identity.json
+*.export.json
+.env*
+
+# Editors and systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Packages
+*.skill
+dist/
